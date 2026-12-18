@@ -5,8 +5,8 @@ description: "Sync tool configs (.golangci.yaml, etc.) from star.yaml"
 tool: "star"
 command: "sync"
 parent: "star config"
-generated: "2026-11-24T20:24:05Z"
-version: "4ce85ac"
+generated: "2026-12-18T03:10:50Z"
+version: "cada9bd"
 ---
 
 # star config sync

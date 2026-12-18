@@ -5,8 +5,8 @@ description: "Upgrade previously deployed packages to newer versions"
 tool: "lore"
 command: "upgrade"
 parent: "lore"
-generated: "2026-11-24T20:24:05Z"
-version: "4ce85ac"
+generated: "2026-12-18T03:10:50Z"
+version: "cada9bd"
 ---
 
 # lore upgrade
