@@ -5,8 +5,8 @@ description: "Register a layer, or re-point one that is registered"
 tool: "writ"
 command: "set"
 parent: "writ repo"
-generated: "2026-11-24T20:24:05Z"
-version: "4ce85ac"
+generated: "2026-12-18T03:10:50Z"
+version: "cada9bd"
 ---
 
 # writ repo set

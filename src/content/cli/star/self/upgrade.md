@@ -5,8 +5,8 @@ description: "Upgrade star, and every devlore program beside it, to one release"
 tool: "star"
 command: "upgrade"
 parent: "star self"
-generated: "2026-11-24T20:24:05Z"
-version: "4ce85ac"
+generated: "2026-12-18T03:10:50Z"
+version: "cada9bd"
 ---
 
 # star self upgrade
