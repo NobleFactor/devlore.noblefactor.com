@@ -185,18 +185,20 @@ jobs:
       # its Azure sign-in does, the azure/login step with the id azure-login, which a job may carry on past, as the
       # site's deploy does, they check the site's Azure credentials at once: a bad one raises its alert, naming the
       # workflow and its run; ones that check fine raise nothing, the failure being the job's own or a moment's. The
-      # App's secrets are for setting a duplicate alert's Resolution. The check is fetched into a folder of its own,
-      # leaving the job's working tree as it is. The job's own token needs issues: write and contents: read. They run
-      # only where the run can read the repository's secrets: never for Dependabot, on any event, and never on a pull
-      # request from a fork, whose runs get none, so that such a failure raises no false alert. They are
-      # noblefactor-engprod's workflow-templates/credentials-check.azure-failure-steps.yml, as landed by
-      # NobleFactor/noblefactor-engprod#613's plan § 5.15.
+      # App's secrets are for setting a duplicate alert's Resolution. The check is fetched from noblefactor-engprod, at
+      # develop, into a folder of its own, leaving the job's working tree as it is, so the repository keeps no copy of
+      # it (noblefactor-engprod#712). The job's own token needs issues: write and contents: read. They run only where
+      # the run can read the repository's secrets: never for Dependabot, on any event, and never on a pull request from
+      # a fork, whose runs get none, so that such a failure raises no false alert. They are noblefactor-engprod's
+      # workflow-templates/credentials-check.azure-failure-steps.yml.
       - uses: actions/checkout@v4
         if: >-
           (failure() || steps.azure-login.outcome == 'failure') && github.actor != 'dependabot[bot]'
           && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
         with:
-          sparse-checkout: .github/credentials-check
+          repository: NobleFactor/noblefactor-engprod
+          ref: develop
+          sparse-checkout: workflow-templates
           path: .credentials-check
       - name: Report a failure the Azure credentials may have caused
         if: >-
@@ -217,7 +219,7 @@ jobs:
           APP_PRIVATE_KEY: ${{ secrets.NOBLEFACTOR_AUTOMATION_APP_PRIVATE_KEY }}
           WORKFLOW: ${{ github.workflow }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        run: bash .credentials-check/.github/credentials-check/credentials-check.sh || true
+        run: bash .credentials-check/workflow-templates/credentials-check.sh || true
 
   close_pull_request:
     if: github.event_name == 'pull_request' && github.event.action == 'closed'
@@ -234,18 +236,20 @@ jobs:
       # its Azure sign-in does, the azure/login step with the id azure-login, which a job may carry on past, as the
       # site's deploy does, they check the site's Azure credentials at once: a bad one raises its alert, naming the
       # workflow and its run; ones that check fine raise nothing, the failure being the job's own or a moment's. The
-      # App's secrets are for setting a duplicate alert's Resolution. The check is fetched into a folder of its own,
-      # leaving the job's working tree as it is. The job's own token needs issues: write and contents: read. They run
-      # only where the run can read the repository's secrets: never for Dependabot, on any event, and never on a pull
-      # request from a fork, whose runs get none, so that such a failure raises no false alert. They are
-      # noblefactor-engprod's workflow-templates/credentials-check.azure-failure-steps.yml, as landed by
-      # NobleFactor/noblefactor-engprod#613's plan § 5.15.
+      # App's secrets are for setting a duplicate alert's Resolution. The check is fetched from noblefactor-engprod, at
+      # develop, into a folder of its own, leaving the job's working tree as it is, so the repository keeps no copy of
+      # it (noblefactor-engprod#712). The job's own token needs issues: write and contents: read. They run only where
+      # the run can read the repository's secrets: never for Dependabot, on any event, and never on a pull request from
+      # a fork, whose runs get none, so that such a failure raises no false alert. They are noblefactor-engprod's
+      # workflow-templates/credentials-check.azure-failure-steps.yml.
       - uses: actions/checkout@v4
         if: >-
           (failure() || steps.azure-login.outcome == 'failure') && github.actor != 'dependabot[bot]'
           && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
         with:
-          sparse-checkout: .github/credentials-check
+          repository: NobleFactor/noblefactor-engprod
+          ref: develop
+          sparse-checkout: workflow-templates
           path: .credentials-check
       - name: Report a failure the Azure credentials may have caused
         if: >-
@@ -266,7 +270,7 @@ jobs:
           APP_PRIVATE_KEY: ${{ secrets.NOBLEFACTOR_AUTOMATION_APP_PRIVATE_KEY }}
           WORKFLOW: ${{ github.workflow }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        run: bash .credentials-check/.github/credentials-check/credentials-check.sh || true
+        run: bash .credentials-check/workflow-templates/credentials-check.sh || true
 
   quality-gate:
     if: github.event_name == 'pull_request' && github.event.action != 'closed'
