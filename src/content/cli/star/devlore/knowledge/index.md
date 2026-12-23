@@ -5,8 +5,8 @@ description: "Generate index.yaml for knowledge domains"
 tool: "star"
 command: "index"
 parent: "star devlore knowledge"
-generated: "2026-12-18T03:10:50Z"
-version: "cada9bd"
+generated: "2026-12-23T04:15:06Z"
+version: "ff4a31e"
 ---
 
 # star devlore knowledge index

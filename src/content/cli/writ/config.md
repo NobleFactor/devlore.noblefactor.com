@@ -5,8 +5,8 @@ description: "Get and set configuration options"
 tool: "writ"
 command: "config"
 parent: "writ"
-generated: "2026-12-18T03:10:50Z"
-version: "cada9bd"
+generated: "2026-12-23T04:15:06Z"
+version: "ff4a31e"
 ---
 
 # writ config
