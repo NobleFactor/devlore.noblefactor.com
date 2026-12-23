@@ -5,8 +5,8 @@ description: "Run pre-commit checks (called by git pre-commit hook)"
 tool: "star"
 command: "pre-commit"
 parent: "star hook"
-generated: "2026-12-18T03:10:50Z"
-version: "cada9bd"
+generated: "2026-12-23T04:15:06Z"
+version: "ff4a31e"
 ---
 
 # star hook pre-commit

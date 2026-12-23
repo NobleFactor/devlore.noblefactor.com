@@ -5,8 +5,8 @@ description: "Modify an existing package manifest"
 tool: "lore"
 command: "update"
 parent: "lore manifest"
-generated: "2026-12-18T03:10:50Z"
-version: "cada9bd"
+generated: "2026-12-23T04:15:06Z"
+version: "ff4a31e"
 ---
 
 # lore manifest update
