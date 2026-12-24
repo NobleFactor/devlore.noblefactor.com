@@ -5,8 +5,8 @@ description: "The store's workflows: each a definition and the execution traces 
 tool: "writ"
 command: "workflow"
 parent: "writ"
-generated: "2026-12-24T05:55:57Z"
-version: "fadbb9b"
+generated: "2026-12-24T16:53:36Z"
+version: "2ca9fa5"
 ---
 
 # writ workflow

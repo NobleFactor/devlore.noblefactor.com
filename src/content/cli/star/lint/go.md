@@ -5,8 +5,8 @@ description: "Run Go lint checks (go mod tidy + golangci-lint)"
 tool: "star"
 command: "go"
 parent: "star lint"
-generated: "2026-12-24T05:55:57Z"
-version: "fadbb9b"
+generated: "2026-12-24T16:53:36Z"
+version: "2ca9fa5"
 ---
 
 # star lint go

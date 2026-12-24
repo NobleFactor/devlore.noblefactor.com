@@ -5,8 +5,8 @@ description: "Deploy projects by creating symlinks in the target location"
 tool: "writ"
 command: "deploy"
 parent: "writ"
-generated: "2026-12-24T05:55:57Z"
-version: "fadbb9b"
+generated: "2026-12-24T16:53:36Z"
+version: "2ca9fa5"
 ---
 
 # writ deploy
