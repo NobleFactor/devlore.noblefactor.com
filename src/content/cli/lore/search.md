@@ -5,8 +5,8 @@ description: "Search available packages in the registry and native package manag
 tool: "lore"
 command: "search"
 parent: "lore"
-generated: "2026-12-24T05:55:57Z"
-version: "fadbb9b"
+generated: "2026-12-24T16:53:36Z"
+version: "2ca9fa5"
 ---
 
 # lore search
