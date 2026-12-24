@@ -5,8 +5,8 @@ description: "Unregister a layer"
 tool: "writ"
 command: "unset"
 parent: "writ repo"
-generated: "2026-12-23T04:15:06Z"
-version: "ff4a31e"
+generated: "2026-12-24T05:55:57Z"
+version: "fadbb9b"
 ---
 
 # writ repo unset
@@ -18,6 +18,15 @@ Unregister a layer
 ```
 writ repo unset <layer>
 ```
+
+## Description
+
+Unregister a layer.
+
+A clone that writ made goes with the registration; a working tree you registered by
+path stays. The files writ placed from the layer stay until the next deploy, which
+removes each one that still stands as writ made it. With no layer left there is
+nothing to deploy: remove the files with writ decommission.
 
 ## Global Options
 

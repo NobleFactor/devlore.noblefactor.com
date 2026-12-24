@@ -5,8 +5,8 @@ description: "Verify the publisher signatures of workflow definitions and execut
 tool: "lore"
 command: "verify"
 parent: "lore workflow"
-generated: "2026-12-23T04:15:06Z"
-version: "ff4a31e"
+generated: "2026-12-24T05:55:57Z"
+version: "fadbb9b"
 ---
 
 # lore workflow verify
@@ -76,8 +76,8 @@ policy ladder:
 
 ```bash
 writ workflow verify
-writ workflow verify --scope home
-writ workflow verify --scope home --kind trace --latest
+writ workflow verify --scope Home
+writ workflow verify --scope Home --kind trace --latest
 writ workflow verify -o table --signing-policy=reject
 writ workflow verify --signing-policy=reject_external ~/Downloads/shared-plan.yaml
 ```
