@@ -5,8 +5,8 @@ description: "List the store's workflows: tool, scope, definition, run count, la
 tool: "writ"
 command: "list"
 parent: "writ workflow"
-generated: "2026-12-23T04:15:06Z"
-version: "ff4a31e"
+generated: "2026-12-24T05:55:57Z"
+version: "fadbb9b"
 ---
 
 # writ workflow list
@@ -58,7 +58,7 @@ recorded against it, and when the newest ran.
 writ workflow list
 writ workflow list -o table
 writ workflow list --tool lore
-writ workflow list --jq '.[] | select(.scope == "home") | .definition' -o value
+writ workflow list --jq '.[] | select(.scope == "Home") | .definition' -o value
 ```
 
 ## Parent Command

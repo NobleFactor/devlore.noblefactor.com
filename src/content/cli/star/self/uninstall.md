@@ -5,8 +5,8 @@ description: "Remove star and supporting files"
 tool: "star"
 command: "uninstall"
 parent: "star self"
-generated: "2026-12-23T04:15:06Z"
-version: "ff4a31e"
+generated: "2026-12-24T05:55:57Z"
+version: "fadbb9b"
 ---
 
 # star self uninstall

@@ -5,8 +5,8 @@ description: "Run a Starlark test script that plans and executes a graph"
 tool: "star"
 command: "run"
 parent: "star devlore test"
-generated: "2026-12-23T04:15:06Z"
-version: "ff4a31e"
+generated: "2026-12-24T05:55:57Z"
+version: "fadbb9b"
 ---
 
 # star devlore test run

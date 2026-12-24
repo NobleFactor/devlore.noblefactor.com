@@ -5,8 +5,8 @@ description: "Deploy projects by creating symlinks in the target location"
 tool: "writ"
 command: "deploy"
 parent: "writ"
-generated: "2026-12-23T04:15:06Z"
-version: "ff4a31e"
+generated: "2026-12-24T05:55:57Z"
+version: "fadbb9b"
 ---
 
 # writ deploy
@@ -33,11 +33,18 @@ Platform-specific variants (e.g., project.Darwin) are selected automatically.
 If a project contains packages-manifest.yaml, the manifest is resolved through
 the lore Planner, adding package installation nodes to the execution graph.
 
+A deploy also removes each file writ placed that it no longer plans: one whose source
+left its layer, and one from a layer you unset or a segment you leave out. It archives
+the file to the recovery site, and removes each directory the removal leaves empty. A
+file you changed is left and reported. While a registered layer can't be read, deploy
+refuses to run and names the layer.
+
 Conflict handling (--conflict) — occupied targets (phase-8 step 49):
   stop     (default) Refuse foreign or locally-modified occupants, listing them;
            writ's own unmodified outputs are recognized and replaced, so
            redeploys flow without the flag
-  skip     Leave every occupied target untouched and continue
+  skip     Leave those occupants alone, name the targets they hold, and deploy
+           the rest; writ records nothing for a target it leaves
   replace  Archive each occupant to the recovery site and overwrite (restorable)
 
 ## Options
