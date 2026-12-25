@@ -5,8 +5,8 @@ description: "Check Starlark files for dead plan.* references and phase-script m
 tool: "star"
 command: "starlark"
 parent: "star lint"
-generated: "2026-12-24T16:53:36Z"
-version: "2ca9fa5"
+generated: "2026-12-25T02:50:13Z"
+version: "dfec54b"
 ---
 
 # star lint starlark
