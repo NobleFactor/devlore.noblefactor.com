@@ -5,8 +5,8 @@ description: "Check status of required lint tools"
 tool: "star"
 command: "tools"
 parent: "star lint"
-generated: "2026-12-25T02:50:13Z"
-version: "dfec54b"
+generated: "2026-12-25T18:43:47Z"
+version: "2f90748"
 ---
 
 # star lint tools

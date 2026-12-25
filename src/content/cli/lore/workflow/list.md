@@ -5,8 +5,8 @@ description: "List the store's workflows: tool, scope, definition, run count, la
 tool: "lore"
 command: "list"
 parent: "lore workflow"
-generated: "2026-12-25T02:50:13Z"
-version: "dfec54b"
+generated: "2026-12-25T18:43:47Z"
+version: "2f90748"
 ---
 
 # lore workflow list
