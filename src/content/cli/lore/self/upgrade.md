@@ -5,8 +5,8 @@ description: "Upgrade lore, and every devlore program beside it, to one release"
 tool: "lore"
 command: "upgrade"
 parent: "lore self"
-generated: "2026-12-24T16:53:36Z"
-version: "2ca9fa5"
+generated: "2026-12-25T02:50:13Z"
+version: "dfec54b"
 ---
 
 # lore self upgrade

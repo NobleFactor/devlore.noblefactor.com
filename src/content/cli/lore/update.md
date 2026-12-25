@@ -5,8 +5,8 @@ description: "Synchronize the local registry cache from the central registry"
 tool: "lore"
 command: "update"
 parent: "lore"
-generated: "2026-12-24T16:53:36Z"
-version: "2ca9fa5"
+generated: "2026-12-25T02:50:13Z"
+version: "dfec54b"
 ---
 
 # lore update

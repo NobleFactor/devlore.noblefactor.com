@@ -5,8 +5,8 @@ description: "Set configuration values"
 tool: "writ"
 command: "set"
 parent: "writ config"
-generated: "2026-12-24T16:53:36Z"
-version: "2ca9fa5"
+generated: "2026-12-25T02:50:13Z"
+version: "dfec54b"
 ---
 
 # writ config set
