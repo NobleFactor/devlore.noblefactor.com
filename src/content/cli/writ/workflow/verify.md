@@ -5,8 +5,8 @@ description: "Verify the publisher signatures of workflow definitions and execut
 tool: "writ"
 command: "verify"
 parent: "writ workflow"
-generated: "2026-12-25T02:50:13Z"
-version: "dfec54b"
+generated: "2026-12-25T18:43:46Z"
+version: "2f90748"
 ---
 
 # writ workflow verify

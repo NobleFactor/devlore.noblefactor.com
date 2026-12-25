@@ -5,8 +5,8 @@ description: "Get configuration values"
 tool: "lore"
 command: "get"
 parent: "lore config"
-generated: "2026-12-25T02:50:13Z"
-version: "dfec54b"
+generated: "2026-12-25T18:43:47Z"
+version: "2f90748"
 ---
 
 # lore config get

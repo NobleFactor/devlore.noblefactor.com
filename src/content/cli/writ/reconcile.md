@@ -5,8 +5,8 @@ description: "Report deployed state: what should be present, from where, and wha
 tool: "writ"
 command: "reconcile"
 parent: "writ"
-generated: "2026-12-25T02:50:13Z"
-version: "dfec54b"
+generated: "2026-12-25T18:43:46Z"
+version: "2f90748"
 ---
 
 # writ reconcile

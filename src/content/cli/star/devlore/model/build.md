@@ -5,8 +5,8 @@ description: "Generate Ollama Modelfile from knowledge domain"
 tool: "star"
 command: "build"
 parent: "star devlore model"
-generated: "2026-12-25T02:50:13Z"
-version: "dfec54b"
+generated: "2026-12-25T18:43:47Z"
+version: "2f90748"
 ---
 
 # star devlore model build
